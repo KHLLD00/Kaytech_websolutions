@@ -58,7 +58,7 @@ export default function ServiceLandingPage({
               ))}
             </ul>
             <div className="mt-8">
-              <Button href="/quote">Request a Website Quote</Button>
+              <Button href="/quote">Request a Website Design Quote</Button>
             </div>
           </div>
         </div>
@@ -66,7 +66,12 @@ export default function ServiceLandingPage({
 
       <Section className="pt-0">
         <div className="rounded-container border border-[var(--color-border)] bg-[var(--color-surface)] px-8 py-12">
-          <h2 className="text-h2">Explore related Kaytech services</h2>
+          <h2 className="text-h2">A design-led service, from brief to handover</h2>
+          <p className="text-body mt-4 max-w-3xl text-[var(--color-text-secondary)]">
+            Kaytech Web Solutions provides website design, not website development. Our work focuses on
+            the website structure, visual interface and user experience, with the final design prepared
+            for handover. Website coding and development are outside this service.
+          </p>
           <div className="mt-6 flex flex-wrap gap-3">
             {related.map((item) => (
               <Link

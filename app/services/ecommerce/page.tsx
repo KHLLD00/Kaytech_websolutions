@@ -3,35 +3,35 @@ import { buildMetadata } from "@/lib/seo";
 
 export const metadata = buildMetadata({
   title: "E-commerce Website Design in Nigeria | Kaytech",
-  description: "E-commerce website design for Nigerian businesses that want to present products online and support a clear path to purchase.",
+  description: "E-commerce website design for Nigerian retailers and brands. Kaytech plans clear product pages, category layouts and shopping journeys.",
   path: "/services/ecommerce",
 });
 
 export default function EcommercePage() {
   return (
     <ServiceLandingPage
-      eyebrow="E-COMMERCE DESIGN"
-      heading="E-commerce website design for Nigerian businesses."
-      intro="Design an online store that presents products clearly and gives customers a straightforward journey from browsing to purchase."
-      description="Kaytech e-commerce design projects can cover product presentation, store structure and cart and checkout experiences."
+      eyebrow="E-COMMERCE WEBSITE DESIGN"
+      heading="E-commerce website design for Nigerian retailers and brands."
+      intro="Kaytech Web Solutions designs online-store experiences that present products clearly and help customers move confidently from browsing towards checkout."
+      description="Our e-commerce design work focuses on the store structure and shopping experience, including product discovery, product information, cart layouts and checkout interface design."
       benefits={[
-        "Product listing and product detail experiences",
-        "Responsive shopping experience across devices",
-        "Cart and checkout design",
-        "Clear product and category organization",
-        "Clear store and category page layouts",
-        "Consistent product page templates",
+        "Product listing and product detail page designs",
+        "Clear product categories and navigation structure",
+        "Responsive shopping experiences across devices",
+        "Cart and checkout interface design",
+        "Consistent product page layouts",
+        "Clear visual hierarchy for product information and calls to action",
       ]}
       bestFor={[
-        "Retail businesses moving products online",
-        "Existing stores that need a dedicated e-commerce website",
-        "Businesses launching a new online store",
-        "Brands that need a clearer product browsing experience",
+        "Retail businesses planning to take their products online",
+        "Existing stores looking to improve their online shopping experience",
+        "Businesses preparing the design for a new online store",
+        "Brands that need clearer product browsing and presentation",
       ]}
       related={[
         { href: "/services/website-design", label: "Website Design" },
         { href: "/services/custom-website-design", label: "Custom Website Design" },
-        { href: "/pricing", label: "Website Pricing" },
+        { href: "/pricing", label: "Website Design Packages" },
       ]}
     />
   );

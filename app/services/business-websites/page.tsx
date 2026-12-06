@@ -2,36 +2,36 @@ import ServiceLandingPage from "@/components/services/ServiceLandingPage";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata = buildMetadata({
-  title: "Business Website Design in Nigeria | Kaytech",
-  description: "Professional business website design for companies and organizations in Abuja and across Nigeria.",
+  title: "Business Website Design in Nigeria | Kaytech Web Solutions",
+  description: "Business website design for Nigerian startups, small businesses and established companies. Create a credible online presence with Kaytech Web Solutions.",
   path: "/services/business-websites",
 });
 
 export default function BusinessWebsitesPage() {
   return (
     <ServiceLandingPage
-      eyebrow="BUSINESS WEBSITES"
-      heading="Professional business website design for Nigerian companies."
-      intro="Get a clear, credible website that explains what your business offers and gives potential customers an easy way to get in touch."
-      description="Kaytech business websites focus on the pages and design a company needs to present its services, establish trust and generate enquiries."
+      eyebrow="BUSINESS WEBSITE DESIGN"
+      heading="Business website design that gives your company a stronger online presence."
+      intro="Kaytech Web Solutions designs professional business websites that explain what your company offers, build trust with potential customers and make it easier for people to enquire."
+      description="We design the essential pages and user journeys your business needs to present its services, communicate its value and guide visitors towards contacting you."
       benefits={[
-        "Professional Home, About, Services and Contact pages",
-        "Clear presentation of products or services",
-        "Responsive design across mobile, tablet and desktop",
-        "Contact and lead-capture forms where required",
-        "Social links and business information",
-        "Clear page structure and visual hierarchy",
+        "Professional Home, About, Services and Contact page designs",
+        "Clear presentation of your products, services and value proposition",
+        "Responsive layouts for mobile, tablet and desktop",
+        "Contact and lead-capture form designs where required",
+        "Space for business details, testimonials and social links",
+        "Consistent page layouts and clear visual hierarchy",
       ]}
       bestFor={[
-        "Small and growing businesses",
-        "Professional service companies",
-        "Local and national Nigerian businesses",
-        "Organizations that need a credible company website",
+        "Small and growing Nigerian businesses",
+        "Established companies and professional service firms",
+        "Startups preparing to launch their online presence",
+        "Organisations that need a more credible company website",
       ]}
       related={[
         { href: "/services/website-design", label: "Website Design" },
-        { href: "/pricing", label: "Website Pricing" },
-        { href: "/quote", label: "Request a Quote" },
+        { href: "/pricing", label: "Website Design Packages" },
+        { href: "/quote", label: "Request a Website Design Quote" },
       ]}
     />
   );

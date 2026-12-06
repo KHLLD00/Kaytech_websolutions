@@ -2,35 +2,35 @@ import ServiceLandingPage from "@/components/services/ServiceLandingPage";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata = buildMetadata({
-  title: "Website Design in Nigeria | Kaytech",
-  description: "Professional website design for businesses in Abuja and across Nigeria, with responsive layouts, clear UX and a strong visual identity.",
+  title: "Website Design in Nigeria | Kaytech Web Solutions",
+  description: "Kaytech Web Solutions designs modern, responsive websites for Nigerian businesses, with clear layouts, thoughtful user journeys and brand-led visuals.",
   path: "/services/website-design",
 });
 
 export default function WebsiteDesignPage() {
   return (
     <ServiceLandingPage
-      eyebrow="WEBSITE DESIGN"
-      heading="Professional website design in Nigeria."
-      intro="Kaytech designs responsive websites that give businesses a clear, credible online presence and make it easier for visitors to take action."
-      description="This service covers the design of a modern business website around your goals, audience, content and brand."
+      eyebrow="WEBSITE DESIGN IN NIGERIA"
+      heading="Professional website design for businesses in Nigeria."
+      intro="Kaytech Web Solutions creates modern, responsive website designs that help Nigerian businesses present their services clearly, build credibility and encourage enquiries."
+      description="Our website design service is shaped around your business goals, audience, content and brand. We plan the page structure, visual direction and user journeys before preparing the design for handover."
       benefits={[
-        "Custom website design suited to your business and brand",
-        "Responsive layouts for desktop, tablet and mobile",
-        "Clear page structure and user journeys",
+        "Custom website layouts aligned with your business and brand",
+        "Responsive designs for desktop, tablet and mobile screens",
+        "Clear page structure and intuitive user journeys",
         "Consistent typography, colour and visual hierarchy",
-        "Consistent design system for colour, type and spacing",
-        "Design support from first concept to final handover",
+        "Reusable design patterns for a consistent experience",
+        "Design presentation, refinement and final handover",
       ]}
       bestFor={[
-        "Businesses creating a new website",
-        "Companies replacing an outdated website",
-        "Organizations that need a stronger online presence",
-        "Businesses that want a clear, purposeful design",
+        "Small businesses building their first professional website",
+        "Established companies refreshing an outdated website",
+        "Startups that need a credible digital presence",
+        "Organisations that want a clear, purposeful website experience",
       ]}
       related={[
-        { href: "/services/business-websites", label: "Business Websites" },
-        { href: "/services/ecommerce", label: "E-commerce Design" },
+        { href: "/services/business-websites", label: "Business Website Design" },
+        { href: "/services/ecommerce", label: "E-commerce Website Design" },
         { href: "/services/custom-website-design", label: "Custom Website Design" },
       ]}
     />

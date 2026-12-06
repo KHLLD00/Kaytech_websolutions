@@ -15,7 +15,7 @@ const inter = Inter({
 
 const title = "Website Design in Nigeria | Kaytech Web Solutions";
 const description =
-  "Kaytech Web Solutions designs modern, responsive websites for businesses in Nigeria and beyond.";
+  "Kaytech Web Solutions is a Nigeria-focused website design studio creating modern, responsive website designs for small businesses and established companies.";
 
 const organizationSchema = {
   "@context": "https://schema.org",
@@ -29,11 +29,12 @@ const organizationSchema = {
     { "@type": "Country", name: "Nigeria" },
     { "@type": "City", name: "Abuja" },
   ],
-  serviceType: [
-    "Website Design",
-    "Business Websites",
-    "E-commerce Design",
-    "Custom Website Design",
+  knowsAbout: [
+    "Website design",
+    "Business website design",
+    "E-commerce website design",
+    "Custom website design",
+    "Website user experience design",
   ],
   sameAs: [CONTACT.twitterUrl],
 };
@@ -64,7 +65,7 @@ export const metadata: Metadata = {
     siteName: "Kaytech Web Solutions",
     type: "website",
     locale: "en_NG",
-    images: [{ url: "/opengraph-image", alt: "Kaytech Web Solutions website preview" }],
+    images: [{ url: "/opengraph-image", alt: "Kaytech Web Solutions website design in Nigeria" }],
   },
   twitter: {
     card: "summary_large_image",

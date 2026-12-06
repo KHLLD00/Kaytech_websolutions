@@ -31,7 +31,7 @@ export function buildMetadata({
       siteName: SITE_NAME,
       type: "website",
       locale: "en_NG",
-      images: [{ url: OG_IMAGE, alt: SITE_NAME + " website preview" }],
+      images: [{ url: OG_IMAGE, alt: SITE_NAME + " website design preview" }],
     },
     twitter: {
       card: "summary_large_image",
